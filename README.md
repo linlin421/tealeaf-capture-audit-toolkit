@@ -2,7 +2,7 @@
 
 De-identified splits, statistical audit scripts, and reproducible verification package accompanying the manuscript:
 
-> **Evaluating Low-Rank Adaptation of DINOv2 for Tea Leaf Age Grading Under Different Capture Grouping Rules**
+> **Frozen Probing Versus Low-Rank Adaptation of DINOv2 for Field Tea Leaf Age Grading**
 
 This toolkit packages our **four-stage capture-grouped evaluation paradigm** for fine-grained agricultural computer vision datasets:
 
