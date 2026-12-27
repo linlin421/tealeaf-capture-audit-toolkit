@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this capture-grouped audit toolkit or split manifests, please cite the accompanying manuscript."
 title: "TeaLeaf Capture-Audit & Evaluation Toolkit"
 version: "1.0.0"
-date-released: "2026-12-21"
+date-released: "2026-12-27"
 license: MIT
 repository-code: "https://github.com/linlin421/tealeaf-capture-audit-toolkit"
 authors:

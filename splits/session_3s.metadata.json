@@ -1,0 +1,31 @@
+{
+  "split_id": "session-3s-seed42-v1",
+  "source_split_sha256": "c1a3036cffffc12c0c660d23be7003f514cf92382d9a48c21bfc08f78c5577f4",
+  "csv_sha256": "ed6710374f02e00a882b72d2a2393357d1445c1a214ceb263dbfdf34e8acdd42",
+  "rule": "audited group_id; same grade folder and camera prefix with consecutive capture times <= 3 s (WhatsApp exports not chained); same-folder DINOv2 ViT-S/14 cosine >= 0.95",
+  "assignment": "StratifiedGroupKFold(n_splits=10, shuffle=True, random_state=42); folds 0-1 test, 2 val, 3-9 train",
+  "images": 2208,
+  "groups": 1968,
+  "largest_group": 16,
+  "counts_by_split_and_grade": {
+    "test": {
+      "1": 112,
+      "2": 124,
+      "3": 101,
+      "4": 105
+    },
+    "train": {
+      "1": 394,
+      "2": 430,
+      "3": 356,
+      "4": 365
+    },
+    "val": {
+      "1": 56,
+      "2": 61,
+      "3": 51,
+      "4": 53
+    }
+  },
+  "overlap_with_frozen_test": 92
+}
